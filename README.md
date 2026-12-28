@@ -4,6 +4,9 @@
 
 # 🛠️ SAP Uzmanlık Müfredatı (S/4HANA, OO-ABAP, RAP, BTP & Fiori)
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 [![SAP S/4HANA](https://img.shields.io/badge/SAP-S%2F4HANA-008FD3?style=for-the-badge&logo=sap&logoColor=white)](02-SAP-S4HANA-Mimarisi/README.md)
 [![ABAP Cloud](https://img.shields.io/badge/Language-OO--ABAP%20%2F%20Cloud-F59E0B?style=for-the-badge)](04-ABAP-ve-Gelistirme-Ortami/README.md)
 [![RAP & OData V4](https://img.shields.io/badge/API-RAP%20%26%20OData_V4-10B981?style=for-the-badge)](05-Modern-SAP-RAP-BTP-Fiori/01-RAP-ve-OData/README.md)
